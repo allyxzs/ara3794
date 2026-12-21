@@ -1,0 +1,33 @@
+{
+ "n": 3794,
+ "name": "Astronomy Cycles Routine Coach",
+ "function": "plans a gentle time routine for astronomy cycles: sessions, milestones, review time and a 4-week goal",
+ "palette": "#c084fc",
+ "layout": "split",
+ "port": 37940,
+ "defaults": [
+  3.0,
+  60.0,
+  8.0,
+  25.0
+ ],
+ "result": [
+  3.0,
+  24.0,
+  45.0,
+  12.0
+ ],
+ "inputs": [
+  "Routine sessions per week",
+  "Minutes per session",
+  "Milestones per session",
+  "Review share (%)"
+ ],
+ "outputs": [
+  "Routine hours per week",
+  "Milestones per week",
+  "Review minutes per week",
+  "4-week sessions goal"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"18\" fill=\"#c084fc\"/><ellipse cx=\"60\" cy=\"60\" rx=\"50\" ry=\"20\" fill=\"none\" stroke=\"#c084fc\" stroke-width=\"6\" transform=\"rotate(-24 60 60)\"/><circle cx=\"102\" cy=\"38\" r=\"8\" fill=\"#c084fc\" opacity=\".8\"/></svg>"
+}
